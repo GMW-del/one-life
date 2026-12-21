@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b1a">
+  <title>한 번의 인생 — 잿빛 왕국 연대기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="sigil">✦</span><span>THE LAST CHRONICLE</span></div>
+      <div class="edition">잿빛 왕국 연대기 <i>·</i> 한 번의 인생</div>
+    </header>
+    <section class="intro" id="intro">
+      <div class="intro-art"><div class="sun"></div><div class="castle">♜</div><div class="art-caption">A WORLD THAT WILL NOT WAIT</div></div>
+      <div class="intro-copy">
+        <p class="eyebrow">YOUR STORY BEGINS</p>
+        <h1>태어난 순간부터<br><em>운명은 움직인다.</em></h1>
+        <p class="lead">이곳에서 당신에게 주어지는 것은 단 한 번의 삶뿐.<br>작은 선택 하나가 한 사람의 일생을 바꿉니다.</p>
+        <label for="playerName">당신의 이름</label>
+        <input id="playerName" maxlength="14" placeholder="이름을 입력하세요" autocomplete="off">
+        <p class="fate-note">태어날 가문은 운명이 정합니다.<br>아주 드물게(1%), 용사의 증표를 타고난 아이가 태어납니다.</p>
+        <button class="primary" id="beginBtn">태어나기 <span>→</span></button>
+      </div>
+    </section>
+    <section class="game hidden" id="game">
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="portrait" id="portrait">✦</div>
+          <div><p class="eyebrow">LIFE RECORD</p><h2 id="heroName">이름</h2><p class="sub" id="heroOrigin"></p></div>
+        </div>
+        <div class="age-line"><span>현재 나이</span><strong id="age">0세</strong></div>
+        <div class="yearbar"><i id="yearFill"></i></div>
+        <div class="age-line" style="padding-top:0"><span>현재 신분</span><strong id="career">—</strong></div>
+        <div class="stats" id="stats"></div>
+        <div class="log"><p class="eyebrow">RECENT CHANGES</p><div id="changeLog"><p class="muted">아직 기록이 없습니다.</p></div></div>
+        <div class="speed" id="speed"><button data-sp="1" class="on">1×</button><button data-sp="2">2×</button><button data-sp="5">5×</button><button data-sp="10">10×</button><button data-sp="30">30×</button></div>
+        <div class="controls">
+          <button id="pauseBtn" class="quiet">Ⅱ 일시정지</button>
+          <button id="restartBtn" class="quiet">↻ 다시 시작</button>
+        </div>
+      </aside>
+      <section class="story">
+        <div class="story-top"><span class="chapter" id="chapter">유년기</span><span class="status" id="status">● 진행 중</span></div>
+        <div class="story-body">
+          <p class="eyebrow" id="eventType">THE FIRST PAGE</p>
+          <h2 id="eventTitle"></h2>
+          <p class="story-text" id="eventText"></p>
+          <div class="scene" id="scene"><span>✧</span></div>
+          <div class="choices" id="choices"></div>
+          <div class="pause-note hidden" id="pauseNote"></div>
+        </div>
+        <footer class="story-footer"><span>잿빛 왕국력 431년 · 1년 = 현실 10분</span><span id="turnCount">기록 0</span></footer>
+      </section>
+    </section>
+    <footer class="page-foot">ONE LIFE. COUNTLESS CONSEQUENCES.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
